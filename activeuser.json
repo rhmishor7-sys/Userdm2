@@ -19,5 +19,12 @@
         "password": "Mishor",
         "expirydate": "10-06-2026",
         "Allowoffline": false
+    },
+    {
+        "device_id": "9d11c1ec439807c8",
+        "username": "Jihad",
+        "password": "Jihad",
+        "expirydate": "03-03-2026",
+        "Allowoffline": false
     }
 ]
