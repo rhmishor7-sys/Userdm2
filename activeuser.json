@@ -26,5 +26,12 @@
         "password": "Jihad",
         "expirydate": "03-03-2026",
         "Allowoffline": false
+    },
+    {
+        "device_id": "aec150406ac7fabc",
+        "username": "Sonia",
+        "password": "Sonia",
+        "expirydate": "03-03-2026",
+        "Allowoffline": false
     }
 ]
